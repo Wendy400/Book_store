@@ -19,13 +19,13 @@ class Coffee:
 
 
     def tip(self):
-        print("This coffee is great, here's a tip")
-        self.price +=1
+        print("This coffee is great, here’s a tip!")
+        self.price += 1
 
 #my_coffee = Coffee("Capuccino", 5)       
-my_coffee = Coffee("Medium", 5)
-my_coffee.tip()                        
-print(my_coffee.price)
+# my_coffee = Coffee("Medium", 5)
+# my_coffee.tip()                        
+# print(my_coffee.price)
 
 
 

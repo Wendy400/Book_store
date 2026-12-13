@@ -18,12 +18,12 @@ class Book:
 
 
     def turn_page(self):
-        print("Flipping the page...wow you read first")
+        print("Flipping the page...wow, you read fast")
 
-my_book = Book("forever after", "2")  # Prints: page_count must be an integer
-my_book = Book("forever after", 412)
-my_book.turn_page()
-print(my_book.title)
+# my_book = Book("forever after", "2")  # Prints: page_count must be an integer
+# my_book = Book("forever after", 412)
+# my_book.turn_page()
+# print(my_book.title)
 
 
     
